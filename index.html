@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Job Application Assistant</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- Animated gradient background -->
+    <div class="bg"></div>
+
+    <div class="container glass">
+        <h1>Job Application Assistant</h1>
+        <p class="subtitle">Smart Resume & Job Description Analyzer</p>
+
+        <div class="input-group">
+            <label>Job Description</label>
+            <textarea id="jobDesc" placeholder="Paste job description here..."></textarea>
+        </div>
+
+        <div class="input-group">
+            <label>Resume</label>
+            <textarea id="resume" placeholder="Paste your resume here..."></textarea>
+        </div>
+
+        <button class="analyze-btn" onclick="analyze()">Analyze</button>
+
+        <div id="output" class="output glass hidden"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
